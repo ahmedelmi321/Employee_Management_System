@@ -1,0 +1,1 @@
+Uses the exact employee_management schema supplied in chat: departments, employees, attendance, users. Column names and enum values are matched in PHP queries. Keep your current database; this project does not ship a replacement database.sql.
